@@ -1,0 +1,19 @@
+
+<h2>Liste des cours</h2>
+
+<p>Nombre de cours : {{ count() }}</p>
+
+<ul>
+  @for (course of courses(); track $index) {
+    <li>{{ course }}</li>
+  }
+</ul>
+
+<button (click)="addCourse()">
+  Ajouter un cours
+</button>
+
+<button (click)="clearCourses()">
+  Vider la liste
+</button>
+

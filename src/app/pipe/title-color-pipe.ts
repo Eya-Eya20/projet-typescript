@@ -4,12 +4,10 @@ import { Pipe, PipeTransform } from '@angular/core';
   name: 'titleColor',
 })
 export class TitleColorPipe implements PipeTransform {
-  transform(title: string): string []
-   {
-    if(title.length >10) {
+  transform(value: unknown): string {
+    if (!value) {
       return 'red';
-    }else {
-      return 'green';
     }
+    return 'green';
   }
-}e
+}

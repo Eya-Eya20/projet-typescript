@@ -1,12 +1,18 @@
-@if (tasks.length > 0) {
+
+<h2>Gestion des tâches</h2>
+
+<p>{{ count() }} tâche(s)</p>
+
+<button (click)="add({title: 'Apprendre Angular'})">
+  Ajouter une tâche
+</button>
+
+<button (click)="clear()">
+  Supprimer toutes les tâches
+</button>
+
 <ul>
-@for (task of tasks; track task.id) {
-<li [style.color]="task.name">
-    {{ task.name | uppercase}}
-</li>
-}
+  @for (task of tasks(); track $index) {
+    <li>{{ task.title }}</li>
+  }
 </ul>
-}
-@else {
-    <p>No tasks available.</p>
-}
