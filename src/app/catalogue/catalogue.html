@@ -1,0 +1,11 @@
+<h2>Catalogue</h2>
+
+<div class="grid">
+  @for (product of products(); track product.id) {
+    <div class="card">
+      <span class="category">{{ product.category }}</span>
+      <h3>{{ product.name }}</h3>
+      <p class="price">{{ product.price }} DH</p>
+    </div>
+  }
+</div>
